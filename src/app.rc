@@ -1,0 +1,51 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "recorder.ico"
+#include "resolution_ids.h"
+
+IDD_SIZE DIALOGEX 0, 0, 225, 112
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "自定义输出分辨率"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "宽度（像素）", -1, 12, 10, 92, 12
+    EDITTEXT IDC_OUTWIDTH, 12, 25, 93, 18, ES_NUMBER | ES_AUTOHSCROLL
+    LTEXT "高度（像素）", -1, 119, 10, 92, 12
+    EDITTEXT IDC_OUTHEIGHT, 119, 25, 93, 18, ES_NUMBER | ES_AUTOHSCROLL
+    LTEXT "", IDC_SIZEHINT, 12, 50, 201, 26
+    PUSHBUTTON "取消", IDCANCEL, 94, 82, 55, 19
+    DEFPUSHBUTTON "确定", IDOK, 157, 82, 55, 19
+END
+#include "saving.h"
+IDD_SEGMENT_TIME DIALOGEX 0, 0, 205, 97
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "自定义分段时长"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "每段时长（分钟）", -1, 12, 14, 91, 14
+    EDITTEXT IDC_MINUTES, 108, 11, 84, 18, ES_NUMBER | ES_AUTOHSCROLL
+    LTEXT "可设置 1 至 120 分钟。", IDC_RANGE_HINT, 12, 38, 180, 18
+    PUSHBUTTON "取消", IDCANCEL, 75, 66, 55, 19
+    DEFPUSHBUTTON "确定", IDOK, 137, 66, 55, 19
+END
+1 VERSIONINFO
+FILEVERSION 1,4,0,0
+PRODUCTVERSION 1,4,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "FileDescription", "轻录屏"
+            VALUE "FileVersion", "1.4.0"
+            VALUE "ProductName", "轻录屏"
+            VALUE "ProductVersion", "1.4.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

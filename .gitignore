@@ -1,0 +1,30 @@
+# 本地备份、录制文件和发布产物
+/备份/
+/录制视频/
+*.mp4
+*.exe
+*.zip
+
+# CMake 与 Visual Studio 构建文件
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+/.vs/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.lib
+
+# 本地配置与凭证
+.env
+.env.*
+*.pem
+*.key
+*.pfx
